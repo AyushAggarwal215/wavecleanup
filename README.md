@@ -18,6 +18,3 @@ This project simulates an AI-powered system for detecting ocean waste and visual
 cd backend  
 pip install -r requirements.txt  
 python app.py  
-
-### Frontend
-Open frontend/index.html in browser
